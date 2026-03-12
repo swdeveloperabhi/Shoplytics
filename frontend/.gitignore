@@ -42,5 +42,5 @@ Thumbs.db
 __pycache__/
 *.pyc
 
-backend/models
+
 backend/data
