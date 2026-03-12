@@ -31,7 +31,6 @@ __pycache__/
 
 # Virtual environments
 backend/venv/
-.venv/
 
 # Node
 node_modules/
