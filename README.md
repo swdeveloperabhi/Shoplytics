@@ -1,4 +1,4 @@
-# Shoplytics — AI-Powered Predictive Analytics for E-Commerce
+# Shoplytics — Predictive Analytics for E-Commerce
 
 Shoplytics is an intelligent analytics platform that uses machine learning to analyze user behavior, predict purchase intent, forecast product demand, and identify customer churn in e-commerce environments.
 
